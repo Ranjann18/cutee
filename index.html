@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For My Diva 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+
+    input {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      margin-top: 15px;
+      width: 80%;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      background-color: white;
+      color: #ff4d6d;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ffe0e9;
+    }
+
+    #surprise {
+      display: none;
+      margin-top: 30px;
+      animation: fadeIn 2s;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 15px;
+      margin-top: 15px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.6);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Happy Valentine's Day Diva 💖</h1>
+    <p>Only special people like Twinkle can unlock this surprise ✨</p>
+
+    <div id="questionBox">
+      <p>Who loves Sani the most? 😏</p>
+      <input type="text" id="answer" placeholder="Type your answer here">
+      <br>
+      <button onclick="checkAnswer()">Unlock Surprise 💌</button>
+    </div>
+
+    <div id="surprise">
+      <h2>Diva ❤️ Sani Forever</h2>
+      <p>My Twinkle ✨</p>
+      <p>
+        I just want to say...  
+        I am really sorry for hurting you even unintentionally.  
+        You mean so much to me.  
+        Thank you for being in my life.  
+        I love you more than words can explain 💖
+      </p>
+      <img src="yourphoto.jpg" alt="Our Memory">
+      <p>Forever yours,  
+      Sani 💕</p>
+    </div>
+  </div>
+
+  <script>
+    function checkAnswer() {
+      var ans = document.getElementById("answer").value.toLowerCase();
+      if(ans.includes("diva")) {
+        document.getElementById("questionBox").style.display = "none";
+        document.getElementById("surprise").style.display = "block";
+      } else {
+        alert("Hmm... think again Twinkle 😌");
+      }
+    }
+  </script>
+</body>
+</html>
